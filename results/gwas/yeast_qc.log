@@ -1,0 +1,40 @@
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)
+Options in effect:
+  --allow-extra-chr
+  --bfile data/gwas_matrix/1011GWAS_matrix
+  --chr-set 16
+  --geno 0.05
+  --keep results/gwas/keep_samples.txt
+  --maf 0.05
+  --make-pgen
+  --mind 0.1
+  --out results/gwas/yeast_qc
+  --threads 4
+
+Hostname: Maels-Macbook-Air.local
+Working directory: /Users/rodrigomaelvizcarramorquecho/prograbioinfo/proyectoextra/fastq-to-gwas
+Start time: Mon Dec  7 14:05:20 2026
+
+Random number seed: 1796673920
+24576 MiB RAM detected; reserving 12288 MiB for main workspace.
+Using up to 4 compute threads.
+1011 samples (0 females, 0 males, 1011 ambiguous; 1011 founders) loaded from
+data/gwas_matrix/1011GWAS_matrix.fam.
+83794 variants loaded from data/gwas_matrix/1011GWAS_matrix.bim.
+Note: No phenotype data present.
+--keep: 610 samples remaining.
+Calculating sample missingness rates... done.
+2 samples removed due to missing genotype data (--mind).
+IDs written to results/gwas/yeast_qc.mindrem.id .
+608 samples (0 females, 0 males, 608 ambiguous; 608 founders) remaining after
+main filters.
+Calculating allele frequencies... done.
+--geno: 491 variants removed due to missing genotype data.
+6555 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+76748 variants remaining after main filters.
+Writing results/gwas/yeast_qc.psam ... done.
+Writing results/gwas/yeast_qc.pvar ... done.
+Writing results/gwas/yeast_qc.pgen ... done.
+
+End time: Mon Dec  7 14:05:20 2026

@@ -1,0 +1,22 @@
+# Raw & intermediate data
+data/raw/
+data/reference/
+data/gwas_matrix/
+data/published_variants/
+
+# Heavy pipeline outputs
+results/qc/*.fastq.gz
+results/alignment/*.bam
+results/alignment/*.bai
+results/variants/*.vcf.gz
+results/variants/*.tbi
+results/gwas/*.pgen
+results/gwas/*.pvar
+results/gwas/*.psam
+results/gwas/*.glm.linear
+
+# Snakemake & OS clutter
+.snakemake/
+logs/
+__pycache__/
+.DS_Store

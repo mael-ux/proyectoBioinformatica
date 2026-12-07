@@ -1,0 +1,23 @@
+name: yeast-gwas
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bcftools
+  - bwa
+  - fastp
+  - graphviz
+  - matplotlib
+  - numpy
+  - pandas
+  - plink2
+  - python=3.11
+  - requests
+  - samtools
+  - scipy
+  - snakemake-minimal
+  - snpeff
+  - pip:
+    - xlrd==2.0.2
+
+prefix: "/Users/rodrigomaelvizcarramorquecho/miniforge3/envs/yeast-gwas"

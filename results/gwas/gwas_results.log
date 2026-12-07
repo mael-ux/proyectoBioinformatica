@@ -1,0 +1,30 @@
+PLINK v2.0.0-b.1.4 64-bit (7 Nov 2026)
+Options in effect:
+  --allow-extra-chr
+  --chr-set 16
+  --covar results/gwas/yeast_pca.eigenvec
+  --covar-variance-standardize
+  --glm hide-covar
+  --out results/gwas/gwas_results
+  --pfile results/gwas/yeast_qc
+  --pheno results/gwas/pheno.tsv
+  --threads 4
+
+Hostname: Maels-Macbook-Air.local
+Working directory: /Users/rodrigomaelvizcarramorquecho/prograbioinfo/proyectoextra/fastq-to-gwas
+Start time: Mon Dec  7 14:05:20 2026
+
+Random number seed: 1796673920
+24576 MiB RAM detected; reserving 12288 MiB for main workspace.
+Using up to 4 compute threads.
+608 samples (0 females, 0 males, 608 ambiguous; 608 founders) loaded from
+results/gwas/yeast_qc.psam.
+76748 variants loaded from results/gwas/yeast_qc.pvar.
+1 quantitative phenotype loaded (608 values).
+10 covariates loaded from results/gwas/yeast_pca.eigenvec.
+--covar-variance-standardize: 10 covariates transformed.
+Calculating allele frequencies... done.
+--glm linear regression on phenotype 'YPDCUSO410MM': done.
+Results written to results/gwas/gwas_results.YPDCUSO410MM.glm.linear .
+
+End time: Mon Dec  7 14:05:20 2026
