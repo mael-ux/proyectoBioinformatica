@@ -20,4 +20,3 @@ dependencies:
   - pip:
     - xlrd==2.0.2
 
-prefix: "/Users/rodrigomaelvizcarramorquecho/miniforge3/envs/yeast-gwas"
